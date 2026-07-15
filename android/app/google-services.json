@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "455902212910",
+    "project_id": "uas-salaya",
+    "storage_bucket": "uas-salaya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455902212910:android:929b2c97aee565659240bf",
+        "android_client_info": {
+          "package_name": "com.example.uas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOtQafrZadkvcXHrpilMvaJvMq_ewTFAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
